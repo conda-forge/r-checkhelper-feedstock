@@ -3,7 +3,7 @@
 
 package:
   name: r-checkhelper
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5488d90039c08fb1935ec1aa9e318412b3cd16f9a63b7c07fa5cbbb4b7ab3508
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
